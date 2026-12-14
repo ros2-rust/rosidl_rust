@@ -1,0 +1,16 @@
+Package: ros-kilted-rosidl-generator-rs
+Architecture: amd64
+Version: 0.5.0+git2-0~2026.12.14.14.20+gb30adc744095
+Priority: optional
+Section: misc
+Maintainer: Esteve Fernandez <esteve@apache.org>
+Installed-Size: 140
+Depends: ros-kilted-ament-cmake, ros-kilted-ros-environment, ros-kilted-rosidl-cmake, ros-kilted-rosidl-generator-c, ros-kilted-rosidl-parser, ros-kilted-rosidl-pycommon, ros-kilted-rosidl-typesupport-c, ros-kilted-rosidl-typesupport-interface
+Filename: ./ros-kilted-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Size: 24872
+MD5sum: bef50963c7fb9ec41dd77fdd8a44ff79
+SHA1: e86dd4822befd6ff50c9ffae7770928033f12cf6
+SHA256: a3520ea0c79fb9900f81ad39c45fb0d88537f92718e8e2008ef482687aa7d00a
+SHA512: 17538cddbc84f061d524c3f8ed4420d48be8aca5068c18a9493c7315955ab712f5a2efcc8ec97df636df4abf384cd48a59cea07d6f186c673b108883aaaf82cd
+Description: Generate the ROS interfaces in Rust.
+

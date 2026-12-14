@@ -1,0 +1,30 @@
+Format: 1.8
+Date: Mon, 10 Aug 2026 00:00:00 -0000
+Source: ros-kilted-rosidl-generator-rs
+Binary: ros-kilted-rosidl-generator-rs
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 0.5.0+git2-0~2026.12.14.14.20+gb30adc744095
+Distribution: noble
+Urgency: high
+Maintainer: Esteve Fernandez <esteve@apache.org>
+Changed-By: Esteve Fernandez <esteve@apache.org>
+Description:
+ ros-kilted-rosidl-generator-rs - Generate the ROS interfaces in Rust.
+Changes:
+ ros-kilted-rosidl-generator-rs (0.5.0+git2-0~2026.12.14.14.20+gb30adc744095) noble; urgency=high
+ .
+   * fix(generator): do not register generated crates in the rust_packages index
+   * fix(generator): make Cargo.toml dependencies deterministic (#28)
+   * fix(generator): allow IDL files outside standard folders
+   * perf(generator): use memcpy paths for primitive sequence conversion (#26)
+   * Contributors: Esteve Fernandez, Mathieu David
+Checksums-Sha1:
+ 56666d5554862a1ebcd25170cfebc5f9d3be03f0 13009 ros-kilted-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ e86dd4822befd6ff50c9ffae7770928033f12cf6 24872 ros-kilted-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Checksums-Sha256:
+ 5d563a314aaab3dd5493b127e8e702e1af7a07b50a29e759151c48c996ad6788 13009 ros-kilted-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ a3520ea0c79fb9900f81ad39c45fb0d88537f92718e8e2008ef482687aa7d00a 24872 ros-kilted-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Files:
+ 05dbdb6af036c95e846a5ddd1859a129 13009 misc optional ros-kilted-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ bef50963c7fb9ec41dd77fdd8a44ff79 24872 misc optional ros-kilted-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
