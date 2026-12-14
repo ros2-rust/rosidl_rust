@@ -1,0 +1,16 @@
+Package: ros-rolling-rosidl-generator-rs
+Architecture: amd64
+Version: 0.5.0+git2-0~2026.12.14.14.20+gb30adc744095
+Priority: optional
+Section: misc
+Maintainer: Esteve Fernandez <esteve@apache.org>
+Installed-Size: 141
+Depends: ros-rolling-ament-cmake, ros-rolling-ros-environment, ros-rolling-rosidl-cmake, ros-rolling-rosidl-generator-c, ros-rolling-rosidl-parser, ros-rolling-rosidl-pycommon, ros-rolling-rosidl-typesupport-c, ros-rolling-rosidl-typesupport-interface
+Filename: ./ros-rolling-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Size: 23366
+MD5sum: a8213517fb016ef3179bd9fe0b282fc3
+SHA1: 5b6c4f7ec5d948febf6c9555fdf780f69ccdb7ee
+SHA256: dcbd81ecf7cdc959c57188553d99d6f5cb6c495d649a032f05efb3a8938a132b
+SHA512: e916e87703764181ab661206cd3dea8021be283cd6a7dc83981e0d95ec0876d181f55794851c1093e849682f54c5b6ec7803e4c19af9c564924b52f992a61367
+Description: Generate the ROS interfaces in Rust.
+

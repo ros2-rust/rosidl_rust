@@ -1,0 +1,30 @@
+Format: 1.8
+Date: Mon, 10 Aug 2026 00:00:00 -0000
+Source: ros-rolling-rosidl-generator-rs
+Binary: ros-rolling-rosidl-generator-rs
+Built-For-Profiles: derivative.ubuntu noudeb
+Architecture: amd64
+Version: 0.5.0+git2-0~2026.12.14.14.20+gb30adc744095
+Distribution: resolute
+Urgency: high
+Maintainer: Esteve Fernandez <esteve@apache.org>
+Changed-By: Esteve Fernandez <esteve@apache.org>
+Description:
+ ros-rolling-rosidl-generator-rs - Generate the ROS interfaces in Rust.
+Changes:
+ ros-rolling-rosidl-generator-rs (0.5.0+git2-0~2026.12.14.14.20+gb30adc744095) resolute; urgency=high
+ .
+   * fix(generator): do not register generated crates in the rust_packages index
+   * fix(generator): make Cargo.toml dependencies deterministic (#28)
+   * fix(generator): allow IDL files outside standard folders
+   * perf(generator): use memcpy paths for primitive sequence conversion (#26)
+   * Contributors: Esteve Fernandez, Mathieu David
+Checksums-Sha1:
+ 6934377ea20f1077e3bd4116dcc35d9f5a35a05d 13064 ros-rolling-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ 5b6c4f7ec5d948febf6c9555fdf780f69ccdb7ee 23366 ros-rolling-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Checksums-Sha256:
+ e7c16ad7d2369ad4b229c54f1eacbd6f4c7cbd59d117b2c2a1ee6597c538326a 13064 ros-rolling-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ dcbd81ecf7cdc959c57188553d99d6f5cb6c495d649a032f05efb3a8938a132b 23366 ros-rolling-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Files:
+ bd0abafbbd401762b6939ea245b814d6 13064 misc optional ros-rolling-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ a8213517fb016ef3179bd9fe0b282fc3 23366 misc optional ros-rolling-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
