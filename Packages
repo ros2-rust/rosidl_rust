@@ -1,0 +1,16 @@
+Package: ros-lyrical-rosidl-generator-rs
+Architecture: amd64
+Version: 0.5.0+git2-0~2026.12.14.14.20+gb30adc744095
+Priority: optional
+Section: misc
+Maintainer: Esteve Fernandez <esteve@apache.org>
+Installed-Size: 141
+Depends: ros-lyrical-ament-cmake, ros-lyrical-ros-environment, ros-lyrical-rosidl-cmake, ros-lyrical-rosidl-generator-c, ros-lyrical-rosidl-parser, ros-lyrical-rosidl-pycommon, ros-lyrical-rosidl-typesupport-c, ros-lyrical-rosidl-typesupport-interface
+Filename: ./ros-lyrical-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Size: 23354
+MD5sum: 5e4dd4c4d5330a0d75d833864a2a0f3a
+SHA1: 0a714bafa3e11d972baeae27d406311d7aa1b997
+SHA256: effef7ec1a3956803671d8e2c887d19ef430448265a5e6b419f7a92d05069746
+SHA512: 6002e43cefed1d796cffc328d09590a6bf5cb9e6f0a4ab1144bd5c1b9232aecd4824222aa27db7ff169ce7f57cead1d9a16363248c807175f59652cd54dfba8e
+Description: Generate the ROS interfaces in Rust.
+

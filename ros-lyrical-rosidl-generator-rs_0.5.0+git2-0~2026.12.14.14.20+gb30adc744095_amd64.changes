@@ -1,0 +1,30 @@
+Format: 1.8
+Date: Mon, 10 Aug 2026 00:00:00 -0000
+Source: ros-lyrical-rosidl-generator-rs
+Binary: ros-lyrical-rosidl-generator-rs
+Built-For-Profiles: derivative.ubuntu noudeb
+Architecture: amd64
+Version: 0.5.0+git2-0~2026.12.14.14.20+gb30adc744095
+Distribution: resolute
+Urgency: high
+Maintainer: Esteve Fernandez <esteve@apache.org>
+Changed-By: Esteve Fernandez <esteve@apache.org>
+Description:
+ ros-lyrical-rosidl-generator-rs - Generate the ROS interfaces in Rust.
+Changes:
+ ros-lyrical-rosidl-generator-rs (0.5.0+git2-0~2026.12.14.14.20+gb30adc744095) resolute; urgency=high
+ .
+   * fix(generator): do not register generated crates in the rust_packages index
+   * fix(generator): make Cargo.toml dependencies deterministic (#28)
+   * fix(generator): allow IDL files outside standard folders
+   * perf(generator): use memcpy paths for primitive sequence conversion (#26)
+   * Contributors: Esteve Fernandez, Mathieu David
+Checksums-Sha1:
+ b467410988fb9e8f4895dd72bd69143e8b7ac46b 13064 ros-lyrical-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ 0a714bafa3e11d972baeae27d406311d7aa1b997 23354 ros-lyrical-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Checksums-Sha256:
+ 64cc5f5bc4fc1b20cfe747b3657ceaca6caeb228967b7946608b8822cdc66a42 13064 ros-lyrical-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ effef7ec1a3956803671d8e2c887d19ef430448265a5e6b419f7a92d05069746 23354 ros-lyrical-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Files:
+ 69ac9b3a6b2c2bac3b88eb5db45a27f1 13064 misc optional ros-lyrical-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ 5e4dd4c4d5330a0d75d833864a2a0f3a 23354 misc optional ros-lyrical-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
