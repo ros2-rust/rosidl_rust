@@ -1,3 +1,9 @@
+0.5.1 (2026-12-14)
+------------------
+* Use rosidl_find_package_idl() to find .idl file paths (#41)
+* Contributors: Nathan Wiebe Neufeldt
+
+
 0.5.0 (2026-08-10)
 ------------------
 * fix(generator): do not register generated crates in the rust_packages index
