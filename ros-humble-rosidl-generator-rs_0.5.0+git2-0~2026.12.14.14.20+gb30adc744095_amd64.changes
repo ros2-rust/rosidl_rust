@@ -1,0 +1,30 @@
+Format: 1.8
+Date: Mon, 10 Aug 2026 00:00:00 -0000
+Source: ros-humble-rosidl-generator-rs
+Binary: ros-humble-rosidl-generator-rs
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 0.5.0+git2-0~2026.12.14.14.20+gb30adc744095
+Distribution: jammy
+Urgency: high
+Maintainer: Esteve Fernandez <esteve@apache.org>
+Changed-By: Esteve Fernandez <esteve@apache.org>
+Description:
+ ros-humble-rosidl-generator-rs - Generate the ROS interfaces in Rust.
+Changes:
+ ros-humble-rosidl-generator-rs (0.5.0+git2-0~2026.12.14.14.20+gb30adc744095) jammy; urgency=high
+ .
+   * fix(generator): do not register generated crates in the rust_packages index
+   * fix(generator): make Cargo.toml dependencies deterministic (#28)
+   * fix(generator): allow IDL files outside standard folders
+   * perf(generator): use memcpy paths for primitive sequence conversion (#26)
+   * Contributors: Esteve Fernandez, Mathieu David
+Checksums-Sha1:
+ 4c2122e20890bb4e4c5ccc516af861b05567e57d 12464 ros-humble-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ 2aa744d70b0bf00e16f10d540b7deadc0403afb1 25232 ros-humble-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Checksums-Sha256:
+ 3d722717daaf2c2c724a4052ac4fcef7780f714e19a34305549e987df8a95de5 12464 ros-humble-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ 20c14eb2514a1833ed285213a03045ea7c4e47b7b07cc5b92cac513368a575b8 25232 ros-humble-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Files:
+ 6a690d3b5e271e0f452cf5bf67fd9b0d 12464 misc optional ros-humble-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.buildinfo
+ 5091b2b29303df0685f2ff469e828750 25232 misc optional ros-humble-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
