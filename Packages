@@ -1,0 +1,16 @@
+Package: ros-jazzy-rosidl-generator-rs
+Architecture: amd64
+Version: 0.5.0+git2-0~2026.12.14.14.20+gb30adc744095
+Priority: optional
+Section: misc
+Maintainer: Esteve Fernandez <esteve@apache.org>
+Installed-Size: 140
+Depends: ros-jazzy-ament-cmake, ros-jazzy-ros-environment, ros-jazzy-rosidl-cmake, ros-jazzy-rosidl-generator-c, ros-jazzy-rosidl-parser, ros-jazzy-rosidl-pycommon, ros-jazzy-rosidl-typesupport-c, ros-jazzy-rosidl-typesupport-interface
+Filename: ./ros-jazzy-rosidl-generator-rs_0.5.0+git2-0~2026.12.14.14.20+gb30adc744095_amd64.deb
+Size: 24886
+MD5sum: 067bd26ef4b462e377bceec0d4c84915
+SHA1: 76f06e6a174d1ee24573eee8e91085b8115520c4
+SHA256: 878e7a6ad812e3185e54f1e817284de55c30139c10f46753bb566f8cb46b5d30
+SHA512: 485f9f0c32feba2fe2869472a4fada4578d5b3962db7fb1c7915e2338f4325394bc4211cb63e4bdf22cfa7535623b01eda46e869e5c40268ab62227dd2880d75
+Description: Generate the ROS interfaces in Rust.
+

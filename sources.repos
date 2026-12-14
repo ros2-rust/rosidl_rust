@@ -1,0 +1,5 @@
+repositories:
+  rosidl_rust:
+    type: git
+    url: https://github.com/ros2-rust/rosidl_rust.git
+    version: b30adc744095312ca91c364bf27ebee7ef0865fe
